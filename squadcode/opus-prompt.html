@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opus 5.6으로 해 볼 3가지: 프롬프트 모음 | 스쿼드코드</title><meta name="description" content="Opus 5.6으로 해 볼 3가지: 프롬프트 모음: 복사해서 쓰는 프롬프트와 방법">
+<style>
+:root{--blue:#1f5cff}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:17px/1.7 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}.brand{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.25;margin:10px 0 20px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.35;margin:44px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:10px 0}ul,ol{padding-left:24px}li{margin:7px 0}a{color:var(--blue)}
+.copy{border:2px solid #111;border-radius:14px;margin:16px 0;overflow:hidden}
+.copy button{display:block;width:100%;min-height:50px;border:0;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.copy button:focus-visible{outline:3px solid #111;outline-offset:-5px}
+pre{margin:0;padding:16px;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7}
+code{background:#eef3ff;border-radius:5px;padding:1px 5px;font-family:inherit}
+.check{list-style:none;padding:0}.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.check input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.table{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #ddd}
+footer{margin-top:52px;padding-bottom:48px}footer p{border-top:2px solid #111;padding-top:18px}
+</style></head><body>
+<header><a class="brand" href="https://www.instagram.com/squadcode.ai/">스쿼드코드</a><h1>Opus 5.6으로 해 볼 3가지: 프롬프트 모음</h1></header>
+<main>
+<h2>1. 가게 홈페이지</h2>
+<div class="copy"><button type="button">복사하기</button><pre>동네 빵집 '아침빵집'의 휴대폰용 홈페이지를 만들어 줘. 대표 메뉴 3개와 가격, 영업시간, 예약 버튼을 넣어 줘. HTML 파일 하나로.
+보기 더 좋게 만들어 줘.</pre></div>
+<p>바꿔 넣을 부분: 가게 이름, 메뉴와 가격, 영업시간. 실제 가격과 시간을 적어 주지 않으면 AI가 지어낼 수 있습니다.</p>
+<p>실제 결과: 마지막 줄을 뺀 것과 넣은 것을 한 번씩 만들어 비교했습니다. 넣은 쪽이 카드의 &quot;붙인 뒤&quot; 화면입니다. 한 번씩만 해 본 것이라 매번 같지는 않습니다. 가격과 영업시간을 적어 주지 않았더니 AI가 지어낸 값이 들어갔습니다.</p>
+<p>꼭 알아 두세요: 예약 버튼은 화면까지만 만들어집니다. 예약이 가게로 전달되게 하려면 따로 연결해야 합니다.</p>
+<h2>2. 휴대폰 게임</h2>
+<div class="copy"><button type="button">복사하기</button><pre>휴대폰 세로 화면에서 한 손으로 하는 게임을 만들어 줘. 설치 없이 열리는 HTML 파일 하나로.
+주인공: 빨간 드래곤. 적: 사방에서 몰려오는 기사.
+규칙: 화면을 끌면 움직이고 공격은 자동. 적을 잡으면 보석이 나오고, 모으면 레벨업해서 카드 3장 중 1장을 고른다. 3분 버티면 보스가 나오고, 잡으면 이긴다.
+그림은 도형으로만. 상점, 뽑기, 로그인은 만들지 마.
+다 만들면 직접 실행해서 이동, 레벨업, 보스, 패배가 되는지 확인하고, 안 된 것은 솔직하게 알려 줘.</pre></div>
+<p>바꿔 넣을 부분: 주인공, 적, 버티는 시간.</p>
+<p>실제 결과: 한 번 보내 나온 게임이 카드 속 화면입니다. 크롬에서 자동으로 조작해 이동, 레벨업, 보스, 이기기, 지기를 확인했습니다. 사람이 휴대폰으로 해 본 것은 아닙니다. 실행 기능이 없는 AI라면 마지막 줄은 빼세요.</p>
+<h2>3. 3D 모형 (아직 써 보지 않았습니다)</h2>
+<div class="copy"><button type="button">복사하기</button><pre>책상에 놓을 휴대폰 거치대를 만들어 줘.</pre></div>
+<p>공식 발표에 나온 3D Builds 기능에 써 볼 만한 예시입니다. 베타이고 Pro, Max, Ultra 요금제에서 쓸 수 있습니다. 휴대폰 크기와 두께를 함께 적으면 좋습니다.</p>
+<h2>쓰는 순서</h2>
+<ol><li>새 대화를 열고 하나를 골라 붙여 넣습니다.</li><li>만들어 준 파일을 열어 봅니다.</li><li>고칠 점을 한 번에 하나씩 말해 줍니다. 예: &quot;예약 버튼을 화면 아래에 붙여 줘.&quot;</li></ol>
+<h2>잘 안 될 때</h2>
+<p>아래는 해 볼 만한 방법이고, 하나씩 시험해 보지는 않았습니다.</p>
+<ul><li>글씨가 작으면: &quot;휴대폰에서 읽기 쉽게 글씨를 키워 줘.&quot;</li><li>하얀 화면만 나오면: &quot;파일을 열었더니 하얀 화면만 나와. 원인을 찾아 고쳐 줘.&quot;</li></ul>
+<p>무료 요금제의 기본 모델은 Sonnet 5.6이라 결과가 다를 수 있습니다.<br>출처 (2026년 12월 26일 확인)</p>
+<ul><li>Opus 5.6: anthropic.com/news/claude-opus-5-6</li><li>3D Builds와 요금제: claude.com/resources/articles/claude-3d-builds</li></ul>
+</main>
+<footer><p>직접 해 본 AI 제작법을 올려요.<br><a href="https://www.instagram.com/squadcode.ai/">인스타그램 @squadcode.ai</a></p></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(b=>b.addEventListener('click',async()=>{
+  const pre=b.nextElementSibling;let ok=true;
+  try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사했어요':'글을 길게 눌러 복사해 주세요';setTimeout(()=>b.textContent='복사하기',2500)}));
+</script></body></html>
