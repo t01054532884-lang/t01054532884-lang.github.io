@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>말로 시켜서 카드뉴스 만들기 | 스쿼드코드</title><meta name="description" content="말로 시켜서 카드뉴스 만들기: 복사해서 쓰는 프롬프트와 방법">
+<style>
+:root{--blue:#1f5cff}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:17px/1.7 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}.brand{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.25;margin:10px 0 20px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.35;margin:44px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:10px 0}ul,ol{padding-left:24px}li{margin:7px 0}a{color:var(--blue)}
+.copy{border:2px solid #111;border-radius:14px;margin:16px 0;overflow:hidden}
+.copy button{display:block;width:100%;min-height:50px;border:0;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.copy button:focus-visible{outline:3px solid #111;outline-offset:-5px}
+pre{margin:0;padding:16px;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7}
+code{background:#eef3ff;border-radius:5px;padding:1px 5px;font-family:inherit}
+.check{list-style:none;padding:0}.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.check input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.table{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #ddd}
+footer{margin-top:52px;padding-bottom:48px}footer p{border-top:2px solid #111;padding-top:18px}
+</style></head><body>
+<header><a class="brand" href="https://www.instagram.com/squadcode.ai/">스쿼드코드</a><h1>말로 시켜서 카드뉴스 만들기</h1></header>
+<main>
+<p>디자인 프로그램은 쓰지 않았습니다. 파일을 저장하고 이미지를 열어 볼 수 있는 AI가 필요합니다. 우리는 Claude Code에서 Opus 5.6으로 했습니다.</p>
+<h2>1. 처음 보낸 말</h2>
+<div class="copy"><button type="button">복사하기</button><pre>인스타 카드뉴스 7장을 만들어 줘. 주제는 &quot;디자인 프로그램 없이 이 카드를 만든 과정&quot;이야.
+
+크기: 한 장에 가로 1080, 세로 1350. HTML로 그려서 PNG 이미지로 저장해 줘.
+모양: 흰 바탕, 검은 글씨, 강조는 파란색 #1F5BFF 하나만. 1장만 화면을 꽉 채운 파란 장면으로. 글꼴은 Noto Sans KR 굵게.
+글씨: 제목은 두 줄, 한 줄에 10자 안쪽. 휴대폰에서 읽히게 가장 작은 글씨도 32보다 크게. 한 장에 할 말은 하나만.
+그림: &quot;그림&quot; 폴더의 빨간 드래곤을 장마다 표정을 바꿔 크게 넣어 줘. 새 캐릭터는 그리지 마.
+
+1장 제목: 디자인 프로그램 없이 / 이 카드를 만들었어요
+2장 제목: 7장 만드는 데 / 걸린 시간. 내용: 첫 판 [시간1], 고치기 [시간2], 다시 시킨 횟수 [횟수]. 대괄호는 나중에 채울 빈칸이니 그대로 둬.
+3장 제목: 1. 장마다 / 할 말 정하기. 보낸 말: &quot;1장 제목은 이것, 2장 내용은 이것&quot;
+4장 제목: 2. 크기와 색 / 정해 주기. 보낸 말: &quot;가로 1080, 세로 1350. 강조는 파란색 하나만&quot;
+5장 제목: 3. 직접 보고 / 고치게 하기. 보낸 말: &quot;저장한 이미지를 열어 보고, 잘리거나 겹친 곳을 고쳐 줘&quot;
+6장 제목: 4. 이상한 곳만 / 짚어 주기. 내용: 고치기 전과 고친 뒤 카드를 나란히. 두 그림 자리는 &quot;전&quot;, &quot;후&quot;라고 적은 빈칸으로 둬.
+7장 제목: 보낸 말 전체를 / DM으로 보내 드려요. 내용: 댓글에 &quot;디엠&quot;을 남겨 주세요
+
+다 만들면 저장한 이미지를 한 장씩 열어 보고, 글씨가 잘리거나 그림과 겹친 곳을 고쳐 줘. 끝나면 무엇을 고쳤는지, 아직 아쉬운 곳은 어디인지 솔직하게 알려 줘.</pre></div>
+<h2>2. 첫 판을 보고 보낸 말</h2>
+<div class="copy"><button type="button">복사하기</button><pre>잘 나왔어. 아래만 고치고 나머지는 그대로 둬.
+
+3장과 4장: 말풍선이 좁아서 말이 여러 줄로 끊겨. 5장처럼 제목 바로 아래에 넓은 말풍선을 두 줄로 놓고, 드래곤은 그 아래에 크게 넣어 줘.
+모든 장: 제목 위 왼쪽에 작게 &quot;스쿼드코드&quot;를 넣어 줘. 1장은 흰색, 나머지는 파란색. 제목과 겹치면 제목을 조금 내려.
+2장: 표 바로 아래에 &quot;클로드가 일한 시간만 잰 값이에요&quot;를 한 줄 넣어 줘.
+6장: &quot;전&quot; 자리에는 전.png를, &quot;후&quot; 자리에는 새로 고친 4장을 넣어 줘. 그림 위에 &quot;전&quot;, &quot;후&quot;를 작게 적어 줘.
+
+고친 뒤 저장한 이미지를 열어 보고, 잘리거나 겹친 곳이 있으면 고쳐 줘.</pre></div>
+<p>두 번 모두 파일을 저장할 곳, 이미지를 저장하는 방법, 새 프로그램을 설치하지 말라는 말을 덧붙였습니다.</p>
+<h2>바꿔 넣을 부분</h2>
+<ul><li>주제와 1~7장의 제목, 내용: 내 이야기로 바꾸세요. 한 장에 할 말은 하나가 읽기 편합니다.</li><li>색: &quot;#1F5BFF&quot; 자리에 원하는 색을 적으세요.</li><li>그림: &quot;그림&quot; 폴더에 내 사진이나 그림을 넣고, 없으면 &quot;그림 없이 글씨와 도형만으로&quot;라고 적으세요.</li><li>대괄호: 아직 모르는 숫자는 빈칸으로 두게 하고, 나중에 확인한 값을 직접 넣으세요. AI가 숫자를 지어내는 일을 줄일 수 있습니다.</li></ul>
+<h2>고칠 때 말하는 방법</h2>
+<ul><li>&quot;예쁘게 해 줘&quot;보다 <strong>몇 장의 무엇이 어떻게 이상한지</strong> 적습니다.</li><li>잘 나온 장을 알려 줍니다. 우리는 &quot;5장처럼&quot;이라고 했습니다.</li><li>&quot;나머지는 그대로 둬&quot;를 붙입니다.</li></ul>
+<h2>실제 결과</h2>
+<div class="table"><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody><tr><td>첫 판</td><td>2분 53초</td></tr><tr><td>고치기</td><td>1분</td></tr><tr><td>다시 시킨 횟수</td><td>1번</td></tr><tr><td>직접 고친 곳</td><td>1곳. 2장의 빈칸 세 개에 실제 숫자를 넣음</td></tr></tbody></table></div>
+<ul><li>클로드가 일한 시간만 잰 값입니다. 보낼 말을 쓰고 카드를 살펴본 시간은 뺐습니다.</li><li>보낸 말도 클로드가 썼습니다. 드래곤 그림은 전에 AI로 만들어 둔 것입니다.</li><li>첫 판을 만들 때 클로드가 스스로 이미지를 열어 보고, 화면 밖으로 잘린 카드와 말풍선을 덮은 뿔을 고쳤습니다.</li><li>2026년 12월 27일에 한 번 해 본 결과입니다.</li></ul>
+<h2>아쉬웠던 점</h2>
+<ul><li>3장, 4장, 7장의 드래곤 표정이 비슷합니다.</li><li>6장에 넣은 작은 카드 속 글씨는 휴대폰에서 읽기 어렵습니다.</li></ul>
+</main>
+<footer><p>직접 해 본 AI 제작법을 올려요.<br><a href="https://www.instagram.com/squadcode.ai/">인스타그램 @squadcode.ai</a></p></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(b=>b.addEventListener('click',async()=>{
+  const pre=b.nextElementSibling;let ok=true;
+  try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사했어요':'글을 길게 눌러 복사해 주세요';setTimeout(()=>b.textContent='복사하기',2500)}));
+</script></body></html>

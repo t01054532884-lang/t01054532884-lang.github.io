@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>단톡방에서 내 할 일만 뽑기 | 스쿼드코드</title><meta name="description" content="단톡방에서 내 할 일만 뽑기: 복사해서 쓰는 프롬프트와 방법">
+<style>
+:root{--blue:#1f5cff}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:17px/1.7 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}.brand{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.25;margin:10px 0 20px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.35;margin:44px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:10px 0}ul,ol{padding-left:24px}li{margin:7px 0}a{color:var(--blue)}
+.copy{border:2px solid #111;border-radius:14px;margin:16px 0;overflow:hidden}
+.copy button{display:block;width:100%;min-height:50px;border:0;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.copy button:focus-visible{outline:3px solid #111;outline-offset:-5px}
+pre{margin:0;padding:16px;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7}
+code{background:#eef3ff;border-radius:5px;padding:1px 5px;font-family:inherit}
+.check{list-style:none;padding:0}.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.check input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.table{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #ddd}
+footer{margin-top:52px;padding-bottom:48px}footer p{border-top:2px solid #111;padding-top:18px}
+</style></head><body>
+<header><a class="brand" href="https://www.instagram.com/squadcode.ai/">스쿼드코드</a><h1>단톡방에서 내 할 일만 뽑기</h1></header>
+<main>
+<h2>짧게 보내기</h2>
+<div class="copy"><button type="button">복사하기</button><pre>단톡방 대화야. 나는 &quot;나무&quot;야. 내가 할 일만 뽑아 줘.</pre></div>
+<p>&quot;나무&quot; 자리에 단톡방 속 내 이름을 넣고, 대화를 같이 보내세요.</p>
+<h2>근거까지 받기</h2>
+<div class="copy"><button type="button">복사하기</button><pre>단톡방 대화야. 나는 &quot;나무&quot;야. 내가 할 일만 뽑아 줘.
+날짜나 양이 바뀌었으면 마지막에 정한 것으로 적어 줘.
+취소됐거나 다른 사람이 맡은 일은 빼 줘.
+할 일마다 근거가 된 말을 한 줄씩 붙여 줘.</pre></div>
+<h2>진짜 대화를 넣기 전에</h2>
+<ul><li>친구 이름은 별명으로 바꾸고, 전화번호, 주소, 계좌번호, 비밀번호는 지우세요.</li><li>회사 대화는 회사 규칙을 먼저 확인하세요.</li><li>돈과 날짜는 원래 대화에서 한 번 더 확인하세요.</li></ul>
+<h2>세 번씩 해 본 결과</h2>
+<div class="table"><table><thead><tr><th></th><th>짧게</th><th>근거까지</th></tr></thead><tbody><tr><td>찾은 할 일 (8개 중)</td><td>8개, 8개, 8개</td><td>8개, 8개, 8개</td></tr><tr><td>바뀐 약속 (3개 중)</td><td>3개, 3개, 3개</td><td>3개, 3개, 3개</td></tr><tr><td>잘못 넣은 일</td><td>없음</td><td>없음</td></tr><tr><td>걸린 시간</td><td>7.7초, 9.4초, 7.8초</td><td>11.2초, 10.4초, 10.0초</td></tr></tbody></table></div>
+<ul><li>길게 적었다고 더 많이 찾지는 않았어요. 달라진 것은 근거가 붙는다는 점이에요. 근거로 붙인 말 35개를 대조하니 모두 대화에 있는 말이었어요.</li><li>여섯 번 모두 &quot;양말 넉넉히 챙기기&quot;도 알려 줬어요. 모두에게 한 말이라 8개에는 넣지 않았어요.</li><li>대화 103개는 우리가 지어낸 거예요. 더 길거나 여러 이야기가 섞인 대화에서는 놓칠 수 있어요.</li><li>우리는 Claude Code에서 대화 파일을 읽게 했어요. Claude Opus 5.6이고(2026년 12월 27일), 보낸 말과 대화는 클로드가 썼어요.</li></ul>
+<h2>정답 8개</h2>
+<ol><li>오늘(월) 밤: 하늘에게 단체 사진 보내기</li><li>수요일까지: 감자에게 못 먹는 음식 말하기</li><li>금요일까지: 토리에게 예약금 3만 원 보내기 (목요일에서 바뀜)</li><li>고기 6인분 사기 (4인분에서 바뀜)</li><li>하늘이 멀미약 사기</li><li>카드 게임 챙기기</li><li>스피커를 충전해서 챙기기</li><li>토요일 아침 8시 반까지 학교 정문으로 가기 (9시에서 바뀜)</li></ol>
+<h2>연습용 대화 (지어낸 대화)</h2>
+<div class="copy"><button type="button">복사하기</button><pre>[오후 7:03] 토리: 얘들아 이번 주말 여행 드디어 간다
+[오후 7:03] 감자: 와 진짜 가는구나
+[오후 7:03] 하늘: 나 벌써 짐 쌀 생각에 설렘
+[오후 7:05] 보리: 아직 월요일인데 ㅋㅋㅋ
+[오후 7:05] 나무: 나도 기대 중
+[오후 7:05] 토리: 숙소는 내가 잡아 놨어. 바비큐장 있는 데로
+[오후 7:06] 감자: 역시 총무
+[오후 7:06] 보리: 방 몇 개야?
+[오후 7:06] 토리: 두 개. 거실도 넓어
+[오후 7:07] 하늘: 사진 보니까 창문 엄청 크더라
+[오후 7:09] 나무: 오 좋다
+[오후 7:09] 토리: 예약금 먼저 내야 해서 한 명당 3만 원씩 목요일까지 나한테 보내 줘
+[오후 7:10] 감자: ㅇㅋ
+[오후 7:10] 하늘: 방금 보냄
+[오후 7:10] 보리: 나도 보냈어
+[오후 7:11] 토리: 확인! 나무만 남았네
+[오후 7:11] 나무: 이따 보낼게
+[오후 7:13] 감자: 근데 저녁은 뭐 먹어
+[오후 7:14] 보리: 당연히 고기지
+[오후 7:14] 하늘: 바비큐장 있으면 무조건 고기
+[오후 7:14] 토리: 그럼 장보기를 나누자
+[오후 7:15] 감자: 나 채소랑 쌈장 할게
+[오후 7:15] 하늘: 나는 음료랑 물
+[오후 7:15] 보리: 나는 라면이랑 햇반
+[오후 7:17] 토리: 나무는 고기 4인분 부탁해도 돼?
+[오후 7:17] 나무: 응 내가 살게
+[오후 7:17] 토리: 숯도 나무가 같이 사 오면 안 돼?
+[오후 7:18] 나무: 그래 같이 살게
+[오후 7:18] 감자: ㅋㅋㅋ 나무 짐꾼
+[오후 7:18] 보리: 다섯 명인데 고기 4인분이면 싸움 나
+[오후 7:19] 하늘: 인정
+[오후 7:21] 토리: 그럼 6인분으로 하자. 나무야 6인분!
+[오후 7:21] 나무: 오케이 6인분
+[오후 7:22] 보리: 평화가 찾아왔다
+[오후 7:22] 감자: 근데 다들 못 먹는 거 있어?
+[오후 7:22] 하늘: 나는 다 먹어
+[오후 7:23] 보리: 나 오이 싫어
+[오후 7:23] 감자: 오이 뺄게. 나머지도 수요일까지 나한테 말해 줘. 장 봐야 해서
+[오후 7:25] 토리: 나는 매운 거 조금만
+[오후 7:26] 감자: 접수. 이제 나무만 말해 주면 끝
+[오후 7:26] 하늘: 아 맞다 지난번 모임 단체 사진 누가 갖고 있어?
+[오후 7:26] 토리: 나무 휴대폰으로 찍었을걸
+[오후 7:27] 하늘: 나무야 그 사진 오늘 밤에 나한테 보내 줘. 앨범 만들고 있어
+[오후 7:27] 나무: 헐 앨범이라니
+[오후 7:27] 보리: 하늘이 정성 뭐야
+[오후 7:29] 하늘: 감동받을 준비해
+[오후 7:29] 감자: 토리 생일도 이번 주잖아
+[오후 7:29] 토리: 쉿 나 여기 있어
+[오후 7:30] 보리: ㅋㅋㅋㅋㅋㅋ 비밀 실패
+[오후 7:30] 하늘: 케이크는 내가 예약할게. 모르는 척해 토리
+[오후 7:30] 토리: 아무것도 못 봤어
+[오후 7:31] 감자: 초 숫자도 비밀로 하자
+[오후 7:33] 토리: 그건 진짜 비밀로 해 줘
+[오후 7:33] 보리: 차는 내가 운전할게. 다섯 명 딱 타
+[오후 7:34] 나무: 보리 최고
+[오후 7:34] 보리: 대신 간식은 조수석이 먹여 주기
+[오후 7:34] 감자: 조수석 내가 찜
+[오후 7:35] 하늘: 나 차멀미 있는데 뒷자리 가운데 싫어
+[오후 7:35] 토리: 그럼 하늘이 창가
+[오후 7:37] 하늘: 고마워
+[오후 7:38] 보리: 나무 집 앞에 약국 있지 않아?
+[오후 7:38] 나무: 응 바로 앞에 있어
+[오후 7:38] 보리: 그럼 올 때 하늘이 멀미약 하나만 사다 줘
+[오후 7:39] 나무: 그럴게
+[오후 7:39] 하늘: 천사들이다 진짜
+[오후 7:39] 토리: 이불이 네 채라던데 하나 모자라
+[오후 7:41] 감자: 누가 하나 가져와야겠네
+[오후 7:41] 토리: 나무가 이불 하나 가져올 수 있어?
+[오후 7:41] 나무: 가져갈 수는 있어
+[오후 7:42] 토리: 잠깐 숙소에 물어볼게
+[오후 7:42] 보리: 차에 이불까지 실으면 꽉 차긴 해
+[오후 7:42] 토리: 물어봤는데 한 채 더 준대! 이불 안 가져와도 돼
+[오후 7:43] 나무: 다행이다
+[오후 7:45] 감자: 밤에는 뭐 하고 놀아
+[오후 7:45] 하늘: 보드게임!
+[오후 7:46] 보리: 나무네 집에 많잖아
+[오후 7:46] 하늘: 나무야 저번에 했던 그 카드 게임 가져와 줘
+[오후 7:46] 나무: 그거 좋지 챙길게
+[오후 7:47] 감자: 이번엔 내가 이긴다
+[오후 7:47] 보리: 저번에 꼴찌 한 사람이 누구더라
+[오후 7:49] 감자: 기억 안 나는데
+[오후 7:50] 토리: 음악도 있어야지. 스피커 있는 사람
+[오후 7:50] 나무: 나 작은 거 하나 있어
+[오후 7:50] 토리: 그럼 충전해서 가져와 줘. 저번에 배터리 없어서 노래 못 틀었잖아
+[오후 7:51] 나무: ㅋㅋㅋ 이번엔 꼭 충전할게
+[오후 7:51] 보리: 노래 목록은 내가 만든다
+[오후 7:51] 하늘: 또 옛날 노래만 나오는 거 아니지
+[오후 7:53] 보리: 명곡이라고 불러 줘
+[오후 7:53] 감자: 출발은 몇 시야
+[오후 7:53] 토리: 토요일 아침 9시에 학교 정문에서 모이자
+[오후 7:54] 보리: 9시면 길 막힐 것 같은데
+[오후 7:54] 감자: 그럼 더 일찍?
+[오후 7:54] 하늘: 8시는 너무해
+[오후 7:55] 토리: 그럼 8시 반으로 하자. 토요일 8시 반 학교 정문!
+[오후 7:57] 나무: 8시 반 확인
+[오후 7:57] 보리: 늦으면 두고 간다
+[오후 7:58] 감자: 아 그리고 숯은 내가 채소 살 때 같이 살게. 나무는 고기만 사
+[오후 7:58] 나무: 오 고마워
+[오후 7:58] 토리: 참 예약금은 금요일까지만 보내면 된대. 하루 늘었어
+[오후 7:59] 감자: 여유 생겼네 나무
+[오후 7:59] 하늘: 다들 감기 조심하고 토요일에 보자
+[오후 8:01] 보리: 양말 넉넉히 챙겨. 저번에 다 젖었잖아
+[오후 8:02] 토리: 진짜 기대된다. 토요일에 봐!</pre></div>
+</main>
+<footer><p>직접 해 본 AI 제작법을 올려요.<br><a href="https://www.instagram.com/squadcode.ai/">인스타그램 @squadcode.ai</a></p></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(b=>b.addEventListener('click',async()=>{
+  const pre=b.nextElementSibling;let ok=true;
+  try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사했어요':'글을 길게 눌러 복사해 주세요';setTimeout(()=>b.textContent='복사하기',2500)}));
+</script></body></html>

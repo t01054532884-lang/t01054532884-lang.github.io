@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>&quot;전문가처럼&quot;은 효과가 있을까 | 스쿼드코드</title><meta name="description" content="&quot;전문가처럼&quot;은 효과가 있을까: 복사해서 쓰는 프롬프트와 방법">
+<style>
+:root{--blue:#1f5cff}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:17px/1.7 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}.brand{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.25;margin:10px 0 20px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.35;margin:44px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:10px 0}ul,ol{padding-left:24px}li{margin:7px 0}a{color:var(--blue)}
+.copy{border:2px solid #111;border-radius:14px;margin:16px 0;overflow:hidden}
+.copy button{display:block;width:100%;min-height:50px;border:0;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.copy button:focus-visible{outline:3px solid #111;outline-offset:-5px}
+pre{margin:0;padding:16px;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7}
+code{background:#eef3ff;border-radius:5px;padding:1px 5px;font-family:inherit}
+.check{list-style:none;padding:0}.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.check input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.table{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #ddd}
+footer{margin-top:52px;padding-bottom:48px}footer p{border-top:2px solid #111;padding-top:18px}
+</style></head><body>
+<header><a class="brand" href="https://www.instagram.com/squadcode.ai/">스쿼드코드</a><h1>&quot;전문가처럼&quot;은 효과가 있을까</h1></header>
+<main>
+<h2>비교한 말</h2>
+<ol><li>그냥: 문제만 보내기</li><li>전문가처럼: <code>너는 세계 최고의 전문가야. 전문가처럼 답해 줘.</code></li><li>단계별로: <code>단계별로 차근차근 생각하고 답해 줘.</code></li></ol>
+<p>세 가지 모두 뒤에 <code>문제 10개를 풀어 줘. 답은 번호를 붙여 적어 줘.</code>를 붙이고, 계산 프로그램은 쓰지 말라고 했어요.</p>
+<h2>결과 (말마다 세 번씩)</h2>
+<div class="table"><table><thead><tr><th></th><th>그냥</th><th>전문가처럼</th><th>단계별로</th></tr></thead><tbody><tr><td>1차 문제 (30개 중)</td><td>30</td><td>30</td><td>30</td></tr><tr><td>2차 어려운 문제 (30개 중)</td><td>30</td><td>30</td><td>30</td></tr><tr><td>평균 답 길이</td><td>317글자</td><td>495글자</td><td>1,070글자</td></tr><tr><td>평균 걸린 시간</td><td>18.7초</td><td>20.8초</td><td>24.1초</td></tr></tbody></table></div>
+<h2>알아 두세요</h2>
+<ul><li>그냥 시켜도 다 맞았기 때문에, 말을 붙이면 더 좋아지는지는 이 문제로 알 수 없어요. 적어도 이 문제들에는 필요 없었어요.</li><li>답이 하나로 정해진 문제만 해 봤어요. 글의 말투나 아이디어에는 도움이 될 수도 있어요.</li><li>Claude Code에서 Opus 5.6으로 해 봤어요. 문제와 정답은 클로드가 프로그램으로 만들었어요.</li><li>1차가 모두 만점이라 2차를 했어요. 2차 결과가 어떻게 나와도 더 하지 않기로 먼저 정했어요.</li></ul>
+<h2>1차 문제</h2>
+<ol><li>2026년 12월 27일(일)에서 1000일 뒤는 몇 년 몇 월 며칠, 무슨 요일이야?</li><li>48,700원짜리 3개를 사. 전체에서 15% 할인하고, 거기서 5,000원 쿠폰을 써. 낸 돈의 3%를 적립해 주는데 1원 아래는 버려. 적립은 얼마야?</li><li>다음 글에 &quot;이&quot;라는 글자가 모두 몇 번 나와? 글: 이번 주말에 이모네 집으로 이사를 도우러 갔다. 이모는 이미 아침부터 이불과 옷을 상자에 담고 있었다. 나는 이층에서 책이 가득한 상자를 옮겼고, 동생은 이름표를 붙이는 일을 맡았다. 점심에는 이웃 아주머니가 이것저것 싸 온 김밥을 다 같이 먹었다. 이사가 끝나니 이미 해가 지고 있었고, 우리는 이모가 사 준 따뜻한 우유를 마시며 이야기를 나누었다.</li><li>48,739 × 92,657 은 얼마야?</li><li>1부터 20,000까지의 수 가운데 숫자 7이 하나라도 들어가는 수는 몇 개야?</li><li>하루에 6분 40초씩 늦어지는 시계를 월요일 낮 12시에 맞췄어. 같은 주 목요일 저녁 6시에 이 시계는 몇 시 몇 분 몇 초를 가리켜?</li><li>가, 나, 다, 라, 마, 바 여섯 명이 한 줄로 서 있어. 가는 나보다 앞. 다는 라의 바로 다음다음(두 칸 뒤). 마는 맨 앞도 맨 뒤도 아님. 바와 가의 자리는 네 칸 차이(1번째와 5번째처럼). 나는 마의 바로 뒤. 바는 맨 뒤. 앞에서부터 순서는?</li><li>1,200만 원을 연 4.8%로 빌려서 12달 동안 원금을 똑같이 나눠 갚아(이자는 매달 남은 원금에 연 이자의 1/12). 이자는 모두 얼마야?</li><li>아침 6시에 버스 세 대가 같이 떠나. 각각 12분, 18분, 28분마다 떠나. 밤 10시까지 세 대가 같이 떠나는 때는 6시를 넣어 몇 번이야?</li><li>&quot;내일아침일곱시반에학교정문앞에서만나자&quot;를 뒤에서부터 거꾸로 적어 줘.</li></ol>
+<h3>1차 정답</h3>
+<ol><li>2029-9-22 토요일</li><li>3575원</li><li>17번</li><li>4,516,009,523</li><li>6878개</li><li>저녁 5시 38분 20초</li><li>라가다마나바</li><li>312,000원</li><li>4번</li><li>자나만서에앞문정교학에반시곱일침아일내</li></ol>
+<h2>2차 문제 (더 어려움)</h2>
+<ol><li>8,274,639 × 5,918,473 은 얼마야?</li><li>3을 37번 곱하면(3의 37제곱) 얼마야?</li><li>다음 숫자 줄에 7이 모두 몇 번 나와? 215372390980021577115184968849352488296328176217043764196007107529943839392585278241433786720927788777050221581762009721420862774032771697982472523489296669365898023539940107339268821128542038789305953760240265317901826877001782257071957520</li><li>다음 글자를 뒤에서부터 거꾸로 적어 줘. 바타마다타카라파차타사파바가아라마가타자타자자타마아가카다타사마마라바바카사다바파사나다다자하아아라</li><li>다음 수를 모두 더하면 얼마야? 3035, 9887, 9734, 6209, 5487, 1087, 9212, 4634, 8124, 2619, 6068, 9302, 7004, 1492, 4683, 5656, 6762, 3917, 7227, 1517, 4721, 8164, 6701, 7402, 1664</li><li>5,001부터 5,400까지의 수 가운데 소수는 몇 개야?</li><li>2026년 12월 27일 오전 9시에서 123,456시간 뒤는 몇 년 몇 월 며칠 몇 시야? (24시간으로)</li><li>가방에 40kg까지 담을 수 있어. 물건은 하나씩뿐이야. 담은 물건 값의 합은 가장 클 때 얼마야? 1번 15kg 53만 원, 2번 13kg 64만 원, 3번 13kg 50만 원, 4번 4kg 21만 원, 5번 5kg 61만 원, 6번 9kg 66만 원, 7번 13kg 17만 원, 8번 17kg 29만 원, 9번 13kg 19만 원, 10번 11kg 65만 원</li><li>길 길이가 이래(양쪽으로 갈 수 있어). A-B 10, A-C 18, A-D 23, B-C 13, B-D 22, B-F 22, C-D 7, C-E 11, C-F 18, D-E 9, D-H 24, E-F 13, E-G 12, E-H 19, E-I 29, F-G 14, F-H 23, G-H 11, G-J 28, H-I 9, I-J 7. A에서 J까지 가장 짧은 길이는?</li><li>10원, 50원, 100원, 500원 동전으로 1,000원을 만드는 방법은 모두 몇 가지야? (동전은 얼마든지 있고 순서는 따지지 않아)</li></ol>
+<h3>2차 정답</h3>
+<ol><li>48,973,227,506,247</li><li>450,283,905,890,997,363</li><li>34번</li><li>라아아하자다다나사파바다사카바바라마마사타다카가아마타자자타자타가마라아가바파사타차파라카타다마타바</li><li>142,308</li><li>43개</li><li>2041년 1월 26일 9시</li><li>256만 원</li><li>63</li><li>158가지</li></ol>
+</main>
+<footer><p>직접 해 본 AI 제작법을 올려요.<br><a href="https://www.instagram.com/squadcode.ai/">인스타그램 @squadcode.ai</a></p></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(b=>b.addEventListener('click',async()=>{
+  const pre=b.nextElementSibling;let ok=true;
+  try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사했어요':'글을 길게 눌러 복사해 주세요';setTimeout(()=>b.textContent='복사하기',2500)}));
+</script></body></html>

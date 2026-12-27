@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>드래곤 게임을 만들 때 보낸 여덟 줄 | 스쿼드코드</title><meta name="description" content="드래곤 게임을 만들 때 보낸 여덟 줄: 복사해서 쓰는 프롬프트와 방법">
+<style>
+:root{--blue:#1f5cff}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:17px/1.7 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}.brand{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.25;margin:10px 0 20px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.35;margin:44px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:10px 0}ul,ol{padding-left:24px}li{margin:7px 0}a{color:var(--blue)}
+.copy{border:2px solid #111;border-radius:14px;margin:16px 0;overflow:hidden}
+.copy button{display:block;width:100%;min-height:50px;border:0;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.copy button:focus-visible{outline:3px solid #111;outline-offset:-5px}
+pre{margin:0;padding:16px;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7}
+code{background:#eef3ff;border-radius:5px;padding:1px 5px;font-family:inherit}
+.check{list-style:none;padding:0}.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.check input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.table{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #ddd}
+footer{margin-top:52px;padding-bottom:48px}footer p{border-top:2px solid #111;padding-top:18px}
+</style></head><body>
+<header><a class="brand" href="https://www.instagram.com/squadcode.ai/">스쿼드코드</a><h1>드래곤 게임을 만들 때 보낸 여덟 줄</h1></header>
+<main>
+<p>파일을 만들어 주는 AI에 그대로 보내면 돼요. 우리는 Claude Code에서 Claude Opus 5.6으로 했어요.</p>
+<h2>여덟 줄</h2>
+<div class="copy"><button type="button">복사하기</button><pre>휴대폰에서 하는 드래곤 게임을 만들어 줘. 설치 없이 열리는 HTML 파일 하나로.
+조작: 세로 화면에서 한 손으로. 화면을 끌면 드래곤이 움직이고 공격은 자동.
+적: 기사들이 사방에서 몰려온다.
+성장: 적을 잡으면 보석이 나오고, 모으면 레벨업해서 카드 3장 중 1장을 고른다.
+이기는 법: 1분 버티면 보스가 나오고, 잡으면 이긴다. 체력이 0이 되면 진다.
+그림: 도형으로만. 주인공은 빨간 드래곤, 적은 회색 기사.
+만들지 말 것: 상점, 뽑기, 로그인, 광고.
+끝: 이기거나 지면 결과를 보여 주고 &quot;다시 하기&quot;를 넣어 줘.</pre></div>
+<h2>한 줄</h2>
+<p>위의 첫 줄만 보냈어요.</p>
+<h2>내 게임으로 바꾸기</h2>
+<ul><li><strong>주인공과 적</strong>: &quot;고양이가 주인공, 적은 청소기&quot;처럼 바꿔 보세요. 그림 줄도 같이 바꿔야 해요.</li><li><strong>시간</strong>: &quot;1분&quot;을 &quot;3분&quot;으로 바꾸면 더 긴 게임을 부탁할 수 있어요.</li><li><strong>소리</strong>: 필요하면 &quot;소리: 공격할 때와 이겼을 때 짧은 효과음&quot;을 한 줄 더 적으세요.</li></ul>
+<h2>세 번씩 해 본 결과</h2>
+<div class="table"><table><thead><tr><th></th><th>한 줄</th><th>여덟 줄</th></tr></thead><tbody><tr><td>만든 시간</td><td>2분 51초, 2분 37초, 2분 36초</td><td>2분 2초, 2분 24초, 2분 21초</td></tr><tr><td>나온 게임</td><td>셋 다 하늘을 나는 슈팅</td><td>셋 다 사방에서 기사가 몰려오는 게임</td></tr><tr><td>오류 없이 시작, 끌어서 이동, 지면 다시 하기</td><td>셋 다 됨</td><td>셋 다 됨</td></tr><tr><td>이기는 끝</td><td>셋 다 없음 (보스를 잡아도 계속됨)</td><td>셋 다 있음 (보스를 잡으면 끝)</td></tr><tr><td>소리</td><td>셋 다 있음</td><td>셋 다 없음</td></tr></tbody></table></div>
+<ul><li>한 줄이 나쁜 것은 아니에요. 말하지 않은 소리, 필살기, 최고 기록을 AI가 스스로 넣었어요. 대신 어떤 게임이 나올지는 AI가 정해요.</li><li>매번 새 대화에서 한 번만 보냈고, 다시 시키지 않았어요. 여섯 개를 모두 적었고 고르지 않았어요.</li><li>2026년 12월 27일에 했고, 보낸 말은 클로드가 썼어요.</li><li>390×844 휴대폰 크기 화면에서 자동 조작으로 확인했어요.</li><li>세 번씩만 해 본 결과라, 다시 하면 다른 게임이 나올 수 있어요.</li></ul>
+</main>
+<footer><p>직접 해 본 AI 제작법을 올려요.<br><a href="https://www.instagram.com/squadcode.ai/">인스타그램 @squadcode.ai</a></p></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(b=>b.addEventListener('click',async()=>{
+  const pre=b.nextElementSibling;let ok=true;
+  try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사했어요':'글을 길게 눌러 복사해 주세요';setTimeout(()=>b.textContent='복사하기',2500)}));
+</script></body></html>

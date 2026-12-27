@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>두 클로드에게 똑같이 시킨 만화 프롬프트 | 스쿼드코드</title><meta name="description" content="두 클로드에게 똑같이 시킨 만화 프롬프트: 복사해서 쓰는 프롬프트와 방법">
+<style>
+:root{--blue:#1f5cff}*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:17px/1.7 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}.brand{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.25;margin:10px 0 20px;letter-spacing:-.02em}
+h2{font-size:23px;line-height:1.35;margin:44px 0 10px}h3{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:10px 0}ul,ol{padding-left:24px}li{margin:7px 0}a{color:var(--blue)}
+.copy{border:2px solid #111;border-radius:14px;margin:16px 0;overflow:hidden}
+.copy button{display:block;width:100%;min-height:50px;border:0;background:var(--blue);color:#fff;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.copy button:focus-visible{outline:3px solid #111;outline-offset:-5px}
+pre{margin:0;padding:16px;white-space:pre-wrap;font-family:inherit;font-size:16px;line-height:1.7}
+code{background:#eef3ff;border-radius:5px;padding:1px 5px;font-family:inherit}
+.check{list-style:none;padding:0}.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.check input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:var(--blue)}
+.table{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #ddd}
+footer{margin-top:52px;padding-bottom:48px}footer p{border-top:2px solid #111;padding-top:18px}
+</style></head><body>
+<header><a class="brand" href="https://www.instagram.com/squadcode.ai/">스쿼드코드</a><h1>두 클로드에게 똑같이 시킨 만화 프롬프트</h1></header>
+<main>
+<h2>보낸 말 전체</h2>
+<div class="copy"><button type="button">복사하기</button><pre>그림 AI를 쓰지 말고 코드(SVG)로만 10초짜리 세로 만화의 장면 5개를 그려 줘. 크기는 1080×1920.
+
+주인공: 빨간 아기 드래곤. 동그란 안경, 파란 후드티, 갈색 뿔 두 개, 주황색 볏, 작은 날개, 크림색 배. 참고 그림을 같이 줄 테니, 그대로 붙이지 말고 단순한 만화 그림으로 새로 그려 줘.
+
+이야기 (한 장면에 2초)
+1. 밤의 아늑한 방. 드래곤 앞 탁자에 촛불 하나 꽂힌 생일 케이크. 드래곤이 설레는 얼굴.
+2. 촛불을 끄려고 숨을 크게 들이마심. 볼이 빵빵하고 눈을 꼭 감음.
+3. 후! 그런데 입에서 바람 대신 커다란 불이 나와 케이크를 덮음. 드래곤은 깜짝 놀란 눈.
+4. 연기가 걷히니 케이크가 새까맣게 탐. 드래곤 얼굴도 그을렸고 눈만 깜빡임.
+5. 케이크를 가까이. 다 탔는데 촛불만 멀쩡히 켜져 있음. 뒤에서 드래곤이 어이없는 표정.
+
+지킬 것
+- 다섯 장면에서 드래곤의 생김새, 색, 선 굵기가 똑같아야 해.
+- 화면을 꽉 채우고, 휴대폰에서 봐도 표정이 바로 읽히게 크게.
+- 그림 안에 글씨는 넣지 마.
+- 나중에 움직일 수 있게 배경, 몸, 머리, 눈, 입, 팔, 날개, 꼬리, 케이크, 촛불, 불을 각각 이름(id) 붙인 묶음으로 나눠 줘.
+- 외부 그림, 글꼴, 인터넷 주소는 쓰지 마.
+- 다 그리면 크롬으로 이미지로 저장해서 직접 보고, 이상한 곳을 고친 뒤 알려 줘. 안 된 것은 솔직하게 알려 줘.
+
+장면1.svg ~ 장면5.svg, 장면1.png ~ 장면5.png, 그리고 그림을 만든 코드 한 파일로 저장해 줘.</pre></div>
+<p>참고 그림이 없으면 &quot;참고 그림을&quot; 문장은 빼세요. 내 컴퓨터의 파일 위치, 저장할 폴더, 크롬 쓰는 규칙을 뺀 것 말고는 실제로 보낸 말과 같습니다. 두 모델에 보낸 말은 저장할 폴더 이름만 달랐습니다.</p>
+<h2>실제 결과</h2>
+<div class="table"><table><thead><tr><th>항목</th><th>A: Fable 5.2</th><th>B: Opus 5.6</th></tr></thead><tbody><tr><td>걸린 시간</td><td>10분 53초</td><td>5분 38초</td></tr><tr><td>스스로 고친 횟수</td><td>2번</td><td>3번</td></tr><tr><td>사람이 다시 시킨 횟수</td><td>0번</td><td>0번</td></tr></tbody></table></div>
+<ul><li>12월 26일에 새 대화에서 한 번씩, 동시에 시켰습니다. 다시 하면 그림과 시간이 달라질 수 있습니다.</li><li>둘 다 글씨 없는 그림 5장을 끝까지 만들었습니다.</li></ul>
+<h2>바꿔 넣을 부분</h2>
+<ul><li>주인공: 색, 옷, 눈에 띄는 특징을 서너 개 적기</li><li>이야기: 다섯 장면에 무슨 일이 일어나는지 한 줄씩. 마지막 장면에 반전 넣기</li><li>크기: 릴스는 1080×1920, 가로 영상은 1920×1080</li></ul>
+<h2>쓰는 순서</h2>
+<ol><li>파일을 저장하고 크롬을 실행할 수 있는 AI를 엽니다. 저는 Claude Code에서 했습니다.</li><li>위의 말을 바꿔서 보냅니다.</li><li>나온 이미지를 보고 고칠 곳을 한 번에 하나씩 말합니다.</li><li>비교해 보고 싶으면 모델만 바꿔 새 대화에 똑같이 보냅니다.</li></ol>
+</main>
+<footer><p>직접 해 본 AI 제작법을 올려요.<br><a href="https://www.instagram.com/squadcode.ai/">인스타그램 @squadcode.ai</a></p></footer>
+<script>
+document.querySelectorAll('.copy button').forEach(b=>b.addEventListener('click',async()=>{
+  const pre=b.nextElementSibling;let ok=true;
+  try{await navigator.clipboard.writeText(pre.textContent)}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사했어요':'글을 길게 눌러 복사해 주세요';setTimeout(()=>b.textContent='복사하기',2500)}));
+</script></body></html>
